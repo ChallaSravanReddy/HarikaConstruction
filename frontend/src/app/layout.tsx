@@ -24,8 +24,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark scroll-smooth">
-      <body className={`${inter.className} bg-dark-900 text-white`}>
+    <html lang="en" className="scroll-smooth">
+      <body className={`${inter.className} bg-light-50 text-slate-900`}>
         <Navbar />
         {children}
         <Toaster position="bottom-right" />
